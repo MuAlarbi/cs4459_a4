@@ -1,0 +1,1 @@
+# TODO: Connect to mongos, set chunk size to 1 MB, then shard the trips and drivers collections with appropriate  keys.
